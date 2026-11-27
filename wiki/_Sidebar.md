@@ -20,7 +20,8 @@
 - [[QAGRA — Quantum-Assisted Gravitational Research Architecture|QAGRA]]
 
 **Core investigation tracks**
-- Antimatter gravity
+- [[Antimatter gravity — ALPHA-g paper|Antihydrogen-Gravity-Measurement]]
+- [[Antimatter video guide|Antihydrogen-Video-Guide]]
 - Equivalence principle
 - Electrogravitics
 - Gravitomagnetism
