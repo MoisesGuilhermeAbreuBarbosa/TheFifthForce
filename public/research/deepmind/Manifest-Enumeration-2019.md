@@ -1,6 +1,6 @@
 # Direct enumeration and document review: formal-papers-2019
 
-Reviewed 2026-12-08. Immutable repository tree: [3345dc9d42e49acc6b62889c2b99f7de6d555683](https://github.com/google-deepmind/formal-papers-2019/tree/3345dc9d42e49acc6b62889c2b99f7de6d555683).
+Reviewed 2026-12-07. Immutable repository tree: [3345dc9d42e49acc6b62889c2b99f7de6d555683](https://github.com/google-deepmind/formal-papers-2019/tree/3345dc9d42e49acc6b62889c2b99f7de6d555683).
 
 ## Verified coverage
 
