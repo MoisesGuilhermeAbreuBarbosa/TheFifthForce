@@ -19,7 +19,7 @@ Nineteen papers crossed the project-specific threshold and received full-primary
 | 2022 unregistered candidate directories | 1,459 | 1,346 |
 | Earlier registered 2022 backlog | 55 | 48 |
 
-Seven tranche paths were already present in the manifest register (`2207.09707`, `2207.09772`, `2207.10770`, `2207.11099`, `2207.12277`, `2207.13736`, and `2207.14767`), so 113 manifest rows were new. DOI/arXiv/version normalization found no duplicate document row in this tranche.
+Seven tranche paths were already present in the manifest register (`2207.09707`, `2207.09772`, `2207.10770`, `2207.11099`, `2207.12277`, `2207.13736`, and `2207.14767`), so 113 manifest rows were new. DOI/arXiv/version normalization found no duplicate document row in this tranche. The all-ledger audit also rechecked the one repeated DOI, `10.1007/s00454-023-00573-2`: [arXiv:2112.07907](https://arxiv.org/abs/2112.07907) and [arXiv:2202.02719](https://arxiv.org/abs/2202.02719) are distinct manuscripts whose arXiv records explicitly state that their contents were published as parts of the same combined journal article. They therefore remain separate document screens while sharing the journal DOI; this is a documented one-to-many identifier exception, not an unresolved duplicate.
 
 ## Full-text reviews
 
