@@ -81,3 +81,12 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Cumulative expected coverage: **12,362 registry paths; 10,880 document IDs; 1,613 full text; 2 methods only; 9,265 screens**.
 - For 2024, **340/4,075 paths are registered and screened**; 3,735 remain.
 - No experimental antigravity or fifth-force evidence was found. Reuse candidates include Fisher-information identifiability, quantum readout likelihoods, neural PDE control, gradient-preserving reduction, stochastic reachability, sequential detection and conventional transport/mechanical/localization baselines.
+
+### 2024 formal-paper tranche 4
+
+- Report: [Manifest-Enumeration-2024-Tranche-04.md](Manifest-Enumeration-2024-Tranche-04.md)
+- Directly reconciled the pinned tree interval `2401.14108`–`2402.03356`: 125 manifests occur in the interval, five were already reviewed in the registry-backlog tranche, and this run adds the remaining **120** documents.
+- Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. All 30 promoted PDFs were text-extracted; seven failed direct abstract endpoints were recovered through exact-title alternate records.
+- Post-commit expected coverage is **12,482 unique manifest paths; 11,000 unique document IDs; 1,643 full text; 2 methods only; 9,355 screens**. For 2024, **460/4,075** manifests are registered and screened, leaving **3,615**.
+- The closest gravity paper, `2401.14342`, is a theoretical quantum-correction/entanglement model whose pinned Lean package repairs several printed formulas. It supplies no experimental antigravity or fifth-force evidence. Reusable work instead concerns nonlinear backgrounds, source recovery, quantum certification, multitime probabilities, causal experiment design, inverse/PDE solvers, saturated measurements and circuit compilation.
+
