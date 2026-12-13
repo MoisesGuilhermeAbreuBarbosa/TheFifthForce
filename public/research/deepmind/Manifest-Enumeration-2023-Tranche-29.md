@@ -9,17 +9,17 @@ Manifest range: `2312.05504`–`2312.13047`
 - Enumerated and opened **120** nested `formalization.yaml` manifests from the pinned 2023 repository.
 - Individually verified **120** document titles and abstracts: **102** directly from arXiv abstract pages and **18** through exact-title alternate primary/publisher/literature-index records after the arXiv endpoint failed.
 - Promoted **30** documents to full-text plus supplement/formalization review; retained **90** as title/abstract/formalization screens.
-- Added **120** new document identities and **120** new manifest paths. There were **0** pre-existing arXiv-ID collisions and **0** DOI collisions in the committed ledger.
+- Added **120** new document identities and **118** new manifest paths. Two paths (`2312.05881`, `2312.06139`) were already registered at an earlier pin and were deduplicated rather than counted again. There were **0** new arXiv-ID collisions and **0** new DOI collisions; three older duplicate-DOI groups elsewhere in the ledger remain an explicit cleanup gap.
 - DOI/version deduplication is by `arxiv:<id>`, with publisher DOI recorded where verified. A later publisher version is not counted as a second document.
 - Every promoted paper's pinned DeepMind README/formalization notes was read. The selected manifests report zero `sorry`; formalization notes frequently add missing hypotheses or counterexamples and are treated as corrections, not as validation of empirical claims.
 
-After this tranche the cumulative coverage should be **11,902 manifests**, **10,432 documents**, **1,497 full-text reviews**, **2 methods-only records**, and **8,933 abstract/formalization screens**. For 2023: **3,485/3,572 manifests registered**, **3,480/3,572 documents screened**, **5 registered source-blocked backlog items**, and **92 unscreened candidates**.
+Post-commit audit verifies **11,900 unique manifest paths**, **10,432 unique document IDs**, **1,497 full-text reviews**, **2 methods-only records**, and **8,933 abstract/formalization screens**. For 2023 the registry contains **3,366 unique manifest paths** and the ledger contains **3,480/3,572 screened document IDs**. Set reconciliation finds 3 registry-only IDs and 117 ledger-only IDs; 92 fixed-inventory candidates remain unscreened.
 
 ## Source recovery and blocks
 
 The direct arXiv abstract endpoint was inaccessible for these 18 IDs, so exact-title alternate sources were used: `2312.05845`, `2312.05969`, `2312.06905`, `2312.07170`, `2312.07324`, `2312.08516`, `2312.08705`, `2312.08990`, `2312.09485`, `2312.09555`, `2312.09662`, `2312.09986`, `2312.10848`, `2312.10876`, `2312.10950`, `2312.11080`, `2312.12454`, `2312.12535`. Publisher versions were used where available, including the DOI-bearing records for `2312.05845`, `2312.07170`, `2312.08705`, `2312.10876`, `2312.12454`, and `2312.12535`. No tranche-29 document remains blocked at abstract level.
 
-Persistent earlier registered-but-unscreened blocks remain: `2301.00782`, `2303.15458`, `2303.16988`, `2304.05679`, `2309.04906`, `2311.00902`. They are not counted as screened here.
+Persistent earlier **full-text** blocks (already counted only as screens) remain: `2301.00782`, `2303.15458`, `2303.16988`, `2304.05679`, `2309.04906`, `2311.00902`. They are not promoted to full-text coverage here. Separately, the registry-only IDs with no ledger row are `2308.15567`, `2312.05470`, and `2312.17170`.
 
 ## Full-text and supplement reviews (30)
 
@@ -370,4 +370,4 @@ Each row records a separately opened and read document. “Screen” means no fu
 
 ## Remaining gap
 
-The 2023 repository still has **87 unregistered manifests** and **92 unscreened documents** in the fixed 3,572-candidate inventory; the difference is the five registered source-blocked backlog records above. Later period repositories and previously identified DeepMind collaborations also remain in the overall review. The automation therefore remains enabled.
+The fixed 2023 inventory still has **92 unscreened document IDs**. Registry/ledger reconciliation is not a simple subtraction: 3,366 unique manifest paths are registered, 3,480 document IDs are screened, 3 IDs are registry-only, and 117 screened IDs are ledger-only. Thus 206 inventory paths are not yet in the registry, but 117 of those already have ledger reviews; 89 are both unregistered and unscreened. Three older DOI groups remain duplicated across different ledger IDs and require version/identity adjudication. Later period repositories and previously identified DeepMind collaborations also remain in the overall review. The automation therefore remains enabled.
