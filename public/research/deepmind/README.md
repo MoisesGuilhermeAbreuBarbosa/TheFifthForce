@@ -63,3 +63,12 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Recovered 17 unavailable arXiv abstract endpoints through exact-title alternate primary, publisher or literature sources; no tranche abstract remains blocked.
 - Cumulative expected coverage: **12,242 registry paths; 10,660 document IDs; 1,553 full text; 2 methods only; 9,105 screens**. For 2024, **220/4,075 paths are registered**, **120/4,075 documents are screened**, and 3,955 remain unscreened.
 - No experimental antigravity or fifth-force evidence was found. Strong reuse candidates include robust variational PINNs, variable projection, PDE estimators/control, mixed-precision inverse solvers, HJB reachable sets, quantum-noise suppression and band-gap nuisance models.
+
+### 2024 formal-paper tranche 2 — registry backlog
+
+- Report: [Manifest-Enumeration-2024-Tranche-02.md](Manifest-Enumeration-2024-Tranche-02.md)
+- Cleared all 100 2024 paths that were registered but lacked ledger reviews: 30 full-text/formalization reviews and 70 individual screens.
+- Recovered 12 unavailable arXiv abstract endpoints through exact-title alternate sources; no tranche abstract remains blocked.
+- Cumulative expected coverage: **12,242 registry paths; 10,760 document IDs; 1,583 full text; 2 methods only; 9,175 screens**.
+- For 2024, **220 paths are registered and all 220 are screened**. The registry-only backlog is zero; 3,855 of the 4,075 pinned-tree documents remain outside both registry and ledger.
+- No experimental antigravity or fifth-force evidence was found. Strong reuse candidates include equivariant field operators, discrete exterior calculus, Koopman control, point-cloud derivatives, selection-conditional uncertainty and conventional wave/flow/jitter baselines.
