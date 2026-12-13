@@ -113,3 +113,11 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. All 30 promoted PDFs were text-extracted; ten abstract endpoint failures were recovered through exact-title alternate primary or bibliographic sources.
 - Post-commit coverage: **12,842 manifest paths; 11,360 document IDs; 1,733 full text; 2 methods only; 9,625 screens**. For 2024, **820/4,075** manifests are registered and screened, leaving **3,255**.
 - No experimental antigravity or fifth-force evidence was found. Reusable results address symmetry-aware quantum phase estimation, noise-mitigated self-calibrating classical shadows, sensing identifiability and conventional restricted-four-body orbit dynamics; all remain methods or controls rather than new-force evidence.
+
+## 2024 formal-paper tranche 8
+
+- Report: [Manifest-Enumeration-2024-Tranche-08.md](Manifest-Enumeration-2024-Tranche-08.md)
+- Direct tree enumeration reconciled **124 manifests** in `2403.05774`–`2403.14398`; four were already covered by the registry backlog, leaving **120 new documents**.
+- Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. Of the abstracts, 104 were verified directly on arXiv and 16 endpoint failures were recovered through exact-title alternate/full-text-index sources.
+- Post-commit coverage: **12,962 repository/manifest paths; 11,480 document IDs; 1,763 full text; 2 methods only; 9,715 screens**. For 2024, **940/4,075** manifests are registered and screened, leaving **3,135**.
+- No experimental antigravity or fifth-force evidence was found. Reusable results cover repaired relativistic diffusion and balance laws, synthetic gravity inversion, classical orbit reconstruction, Vlasov–Poisson backgrounds, quantum subspace/scattering diagnostics, and acoustic/wave veto methods.
