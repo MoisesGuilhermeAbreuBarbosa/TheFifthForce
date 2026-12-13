@@ -90,3 +90,11 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Post-commit expected coverage is **12,482 unique manifest paths; 11,000 unique document IDs; 1,643 full text; 2 methods only; 9,355 screens**. For 2024, **460/4,075** manifests are registered and screened, leaving **3,615**.
 - The closest gravity paper, `2401.14342`, is a theoretical quantum-correction/entanglement model whose pinned Lean package repairs several printed formulas. It supplies no experimental antigravity or fifth-force evidence. Reusable work instead concerns nonlinear backgrounds, source recovery, quantum certification, multitime probabilities, causal experiment design, inverse/PDE solvers, saturated measurements and circuit compilation.
 
+### 2024 formal-paper tranche 5
+
+- Report: [Manifest-Enumeration-2024-Tranche-05.md](Manifest-Enumeration-2024-Tranche-05.md)
+- Direct tree enumeration reconciled 124 manifests in `2402.03579`–`2402.10489`; four were already covered by the registry-backlog tranche, leaving **120 new documents**.
+- Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. All promoted PDFs were text-extracted; seven unavailable abstract endpoints were recovered through exact-title alternate sources.
+- Expected post-commit coverage: **12,602 unique manifest paths; 11,120 unique document IDs; 1,673 full text; 2 methods only; 9,445 screens**. For 2024, **580/4,075** manifests are registered and screened, leaving **3,495**.
+- The closest physical match is an analytic Casimir-energy paper. It is reusable for conventional vacuum-boundary calculations but supplies no experimental antigravity or fifth-force evidence. Other reusable results concern quantum-state transfer, oscillator uncertainty, low-energy product formulas, robust Bayes factors, nuisance misspecification, inverse PDEs, sequential inference and control.
+
