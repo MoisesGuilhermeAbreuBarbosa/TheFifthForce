@@ -137,3 +137,11 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Added **30 full-text/formalization reviews** and **90 individual screens**. 112 abstracts were verified directly and eight endpoint failures recovered through exact-title sources.
 - Post-commit coverage: **13,202 repository/manifest paths; 11,720 document IDs; 1,823 full text; 2 methods only; 9,895 screens**. For 2024, **1,180/4,075** are covered, leaving **2,895**.
 - No experimental antigravity or fifth-force evidence was found; `2404.02350` is a theoretical vacuum-energy model, not an observation.
+
+## 2024 formal-paper tranche 11
+
+- Report: [Manifest-Enumeration-2024-Tranche-11.md](Manifest-Enumeration-2024-Tranche-11.md)
+- Enumerated **120 new manifests** in `2404.07028`–`2404.14440`, with no backlog duplicates.
+- Added **30 full-text reviews** and **90 screens**; 110 abstracts were direct and ten recovered by exact-title alternates.
+- Post-commit: **13,322 paths; 11,840 documents; 1,853 full text; 2 methods; 9,985 screens**. 2024 coverage is **1,300/4,075**, leaving **2,775**.
+- No experimental fifth-force evidence; `2404.13187` is a hypothetical Lorentz-violating Casimir calculation, not an observation.
