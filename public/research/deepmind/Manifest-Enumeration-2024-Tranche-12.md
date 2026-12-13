@@ -2,19 +2,19 @@
 
 ## Scope and verification
 
-This run resumes the committed coverage ledger after `arXiv:2404.14440`. It enumerates **120 previously unseen pinned manifests** from `2404.15074` through `2405.04552` in [google-deepmind/formal-papers-2024](https://github.com/google-deepmind/formal-papers-2024/tree/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv). Each title and abstract-level scope was checked individually against the primary arXiv record where available. **107** abstracts were available directly from arXiv; **13** inaccessible arXiv endpoints were checked through exact-title/arXiv-ID alternate full-text-index passages. No row is inferred solely from a repository name.
+This run resumes the committed coverage ledger after `arXiv:2404.14440`. It examines **120 pinned manifests**; **115 were previously unseen**, while five were previously covered backlog entries caught by the post-run deduplication audit from `2404.15074` through `2405.04552` in [google-deepmind/formal-papers-2024](https://github.com/google-deepmind/formal-papers-2024/tree/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv). Each title and abstract-level scope was checked individually against the primary arXiv record where available. **107** abstracts were available directly from arXiv; **13** inaccessible arXiv endpoints were checked through exact-title/arXiv-ID alternate full-text-index passages. No row is inferred solely from a repository name.
 
-- Full-text + pinned formalization review: **30**
-- Title/abstract + pinned formalization screen: **90**
+- Full-text + pinned formalization examination: **30** (**28 new unique reviews**, 2 verification refreshes)
+- Title/abstract + pinned formalization examination: **90** (**87 new unique screens**, 3 verification refreshes)
 - New published DOI collisions against the committed ledger: **0**
 - Manifest formalizations with nonzero `sorry_count`: **0**
 - New claim of fifth-force, antigravity, equivalence-principle violation, or anomalous gravity evidence: **0**
 
-Deduplication key is arXiv ID plus manifest version, with published DOI normalized separately. The arXiv-issued DataCite DOI is not treated as a distinct publication DOI.
+Deduplication key is arXiv ID plus manifest version, with published DOI normalized separately. The five refreshed backlog records were `2404.15188`, `2404.15359`, `2404.16220`, `2404.17404`, and `2404.18295`; they remain single rows in the registry and ledger. The arXiv-issued DataCite DOI is not treated as a distinct publication DOI.
 
 ## Full-text reviews
 
-The following papers were promoted because their methods or assumptions touch quantum measurement, electromagnetic/plasma backgrounds, inverse problems, stability, sensor fusion, numerical field models, or force-test controls. “Lean reuse” means reuse of the pinned DeepMind formalization after checking its README fidelity notes; it does not mean the source paper experimentally validates this project.
+Thirty papers were examined at full-text depth; 28 add new unique full-text coverage and two refresh already-covered records. They were selected because their methods or assumptions touch quantum measurement, electromagnetic/plasma backgrounds, inverse problems, stability, sensor fusion, numerical field models, or force-test controls. “Lean reuse” means reuse of the pinned DeepMind formalization after checking its README fidelity notes; it does not mean the source paper experimentally validates this project.
 
 | arXiv | Paper | Method and result | Assumptions / fidelity | Data or supplement | Project and Lean reuse |
 |---|---|---|---|---|---|
@@ -56,15 +56,15 @@ The following papers were promoted because their methods or assumptions touch qu
 | arXiv | Title | Abstract verification | Decision | Abstract-level finding |
 |---|---|---|---|---|
 | [2404.15074](https://arxiv.org/abs/2404.15074) | Outage Probability Analysis of Wireless Paths with Faulty Reconfigurable Intelligent Surfaces | Direct | Full text | We consider a next generation wireless network incorporating a base station a set of typically low-cost and faulty Reconfigurable Intelligent Surfaces (RISs). |
-| [2404.15188](https://arxiv.org/abs/2404.15188) | Answers to questions of Grünbaum and Loewner | Direct | Screen | We construct a convex body $K$ in $\mathbb{R}^n$, $n \geq 5$, with the property that there is exactly one hyperplane $H$ passing through $c(K)$, the centroid of $K$, such that the centroid of $K\cap H$ coincides with $c(K)$. |
+| [2404.15188](https://arxiv.org/abs/2404.15188) | Answers to questions of Grünbaum and Loewner | Direct | Verification refresh | We construct a convex body $K$ in $\mathbb{R}^n$, $n \geq 5$, with the property that there is exactly one hyperplane $H$ passing through $c(K)$, the centroid of $K$, such that the centroid of $K\cap H$ coincides with $c(K)$. |
 | [2404.15354](https://arxiv.org/abs/2404.15354) | Polynomial Selection in Spectral Graph Neural Networks: An Error-Sum of Function Slices Approach | Direct | Screen | Spectral graph neural networks are proposed to harness spectral information inherent in graph-structured data through the application of polynomial-defined graph filters, recently achieving notable success in graph-based web applications. |
-| [2404.15359](https://arxiv.org/abs/2404.15359) | Dynamically Iterated Filters: A unified framework for improved iterated filtering and smoothing | Direct | Full text | Typical iterated filters, such as the iterated extended Kalman filter (IEKF), iterated unscented Kalman filter (IUKF), and iterated posterior linearization filter (IPLF), have been developed to improve the linearization point (or density) of the likelihood lin |
+| [2404.15359](https://arxiv.org/abs/2404.15359) | Dynamically Iterated Filters: A unified framework for improved iterated filtering and smoothing | Direct | Verification refresh | Typical iterated filters, such as the iterated extended Kalman filter (IEKF), iterated unscented Kalman filter (IUKF), and iterated posterior linearization filter (IPLF), have been developed to improve the linearization point (or density) of the likelihood lin |
 | [2404.15362](https://arxiv.org/abs/2404.15362) | Decomposition of Approximately Monotone and Convex Sequences | Direct | Screen | In this paper, we primarily deal with approximately monotone and convex sequences. |
 | [2404.15438](https://arxiv.org/abs/2404.15438) | A magnetic oriented approach to the systematic coupling of field and circuit equations | Alternate | Full text | Develops a magnetic-oriented, power-balance-preserving coupling of magneto-quasistatic field equations and circuit differential-algebraic equations; index analysis is left open. |
 | [2404.15461](https://arxiv.org/abs/2404.15461) | Modal Semantics for Reasoning with Probability and Uncertainty | Direct | Full text | This paper belongs to the field of probabilistic modal logic, focusing on a comparative analysis of two distinct semantics: one rooted in Kripke semantics and the other in neighbourhood semantics. |
 | [2404.15682](https://arxiv.org/abs/2404.15682) | Fixed points for three point generalized orbital triangular contractions | Direct | Screen | In this paper we introduce and study new classes of mappings in metric spaces. |
 | [2404.15797](https://arxiv.org/abs/2404.15797) | Optimal Experimental Design for Large-Scale Inverse Problems via Multi-PDE-constrained Optimization | Direct | Full text | Accurate parameter dependent electro-chemical numerical models for lithium-ion batteries are essential in industrial application. |
-| [2404.16220](https://arxiv.org/abs/2404.16220) | When does a bent concatenation not belong to the completed Maiorana-McFarland class? | Direct | Screen | Every Boolean bent function $f$ can be written either as a concatenation $f=f_1\|\|f_2$ of two complementary semi-bent functions $f_1,f_2$; or as a concatenation $f=f_1\|\|f_2\|\|f_3\|\|f_4$ of four Boolean functions $f_1,f_2,f_3,f_4$, all of which are simultaneously  |
+| [2404.16220](https://arxiv.org/abs/2404.16220) | When does a bent concatenation not belong to the completed Maiorana-McFarland class? | Direct | Verification refresh | Every Boolean bent function $f$ can be written either as a concatenation $f=f_1\|\|f_2$ of two complementary semi-bent functions $f_1,f_2$; or as a concatenation $f=f_1\|\|f_2\|\|f_3\|\|f_4$ of four Boolean functions $f_1,f_2,f_3,f_4$, all of which are simultaneously  |
 | [2404.16228](https://arxiv.org/abs/2404.16228) | Which statistical hypotheses are afflicted with false confidence? | Direct | Screen | The false confidence theorem establishes that, for any data-driven, precise-probabilistic method for uncertainty quantification, there exists (non-trivial) false hypotheses to which the method tends to assign high confidence. |
 | [2404.16252](https://arxiv.org/abs/2404.16252) | Stabilization of hyperbolic reaction-diffusion systems on directed networks through the generalized Routh-Hurwitz criterion for complex polynomials | Direct | Full text | The study of dynamical systems on complex networks is of paramount importance in engineering, given that many natural and artificial systems find a natural embedding on discrete topologies. |
 | [2404.16327](https://arxiv.org/abs/2404.16327) | Generalized Step-Chirp Sequences With Flexible Bandwidth | Alternate | Screen | Constructs generalized step-chirp sequences with tunable bandwidth and beam direction for massive-MIMO beam sweeping, trading phase resolution against sidelobe level. |
@@ -82,7 +82,7 @@ The following papers were promoted because their methods or assumptions touch qu
 | [2404.17263](https://arxiv.org/abs/2404.17263) | Multiple-Target Detection in Cell-Free Massive MIMO-Assisted ISAC | Direct | Full text | We propose a distributed implementation for integrated sensing and communication (ISAC) backed by a massive multiple input multiple output (CF-mMIMO) architecture without cells. |
 | [2404.17351](https://arxiv.org/abs/2404.17351) | On the index of power compositional polynomials | Direct | Screen | The index of a monic irreducible polynomial $f(x)\in\mathbb{Z}[x]$ having a root $\theta$ is the index $[\mathbb{Z}_K:\mathbb{Z}[\theta]]$, where $\mathbb{Z}_K$ is the ring of algebraic integers of the number field $K=\mathbb{Q}(\theta)$. |
 | [2404.17375](https://arxiv.org/abs/2404.17375) | Properties of the complementarity set for the cone of copositive matrices | Alternate | Screen | Studies local defining equations and regularity of the complementarity set for copositive and completely positive matrix cones. |
-| [2404.17404](https://arxiv.org/abs/2404.17404) | A Breiman's theorem for conditional dependent random vector and its applications to risk theory | Direct | Screen | In this paper, we give a Breiman's theorem for conditional dependent random vector, where one component has a regularly-varying-tailed distribution with the index $\alpha\ge0$ and its slowly varying function satisfies a relaxed condition, while the other compo |
+| [2404.17404](https://arxiv.org/abs/2404.17404) | A Breiman's theorem for conditional dependent random vector and its applications to risk theory | Direct | Verification refresh | In this paper, we give a Breiman's theorem for conditional dependent random vector, where one component has a regularly-varying-tailed distribution with the index $\alpha\ge0$ and its slowly varying function satisfies a relaxed condition, while the other compo |
 | [2404.17428](https://arxiv.org/abs/2404.17428) | Lower Bounds for the Minimum Spanning Tree Cycle Intersection Problem | Direct | Screen | Minimum spanning trees are important tools in the analysis and design of networks. |
 | [2404.17478](https://arxiv.org/abs/2404.17478) | Correction Formulas for the Mølmer-Sørensen Gate Under Strong Driving | Direct | Screen | The Mølmer-Sørensen gate is a widely used entangling gate for ion platforms with inherent robustness to trap heating. |
 | [2404.17564](https://arxiv.org/abs/2404.17564) | Half-space separation in monophonic convexity | Direct | Screen | We study half-space separation in the convexity of chordless paths of a graph, i.e., monophonic convexity. |
@@ -99,7 +99,7 @@ The following papers were promoted because their methods or assumptions touch qu
 | [2404.18187](https://arxiv.org/abs/2404.18187) | Joint Spectrum Partitioning and Power Allocation for Energy Efficient Semi-Integrated Sensing and Communications | Direct | Full text | With spectrum resources becoming congested and the emergence of sensing-enabled wireless applications, conventional resource allocation methods need a revamp to support communications-only, sensing-only, and integrated sensing and communication (ISaC) services |
 | [2404.18205](https://arxiv.org/abs/2404.18205) | LEGO-like Small-Model Constructions for Åqvist's Logics | Direct | Screen | Åqvist's logics (E, F, F+(CM), and G) are among the best-known systems in the long tradition of preference-based approaches for modeling conditional obligation. |
 | [2404.18247](https://arxiv.org/abs/2404.18247) | Classical integrability in the presence of a cosmological constant: analytic and machine learning results | Direct | Full text | We study the integrability of two-dimensional theories that are obtained by a dimensional reduction of certain four-dimensional gravitational theories describing the coupling of Maxwell fields and neutral scalar fields to gravity in the presence of a potential |
-| [2404.18295](https://arxiv.org/abs/2404.18295) | Spectral analysis and best decay rate of the wave propagator on the tadpole graph | Direct | Full text | We consider the damped wave semigroup on the tadpole graph ${\mathcal R}$. |
+| [2404.18295](https://arxiv.org/abs/2404.18295) | Spectral analysis and best decay rate of the wave propagator on the tadpole graph | Direct | Verification refresh | We consider the damped wave semigroup on the tadpole graph ${\mathcal R}$. |
 | [2404.18338](https://arxiv.org/abs/2404.18338) | An extension of the box method discrete fracture model (Box-DFM) to include low-permeable barriers with minimal additional degrees of freedom | Direct | Screen | The box method discrete fracture model (Box-DFM) is an important finite volume-based discrete fracture model (DFM) to simulate flows in fractured porous media. |
 | [2404.18351](https://arxiv.org/abs/2404.18351) | Maximal Ideals in Commutative Rings and the Axiom of Choice | Direct | Screen | It is well-known that within Zermelo-Fraenkel set theory (ZF), the Axiom of Choice (AC) implies the Maximal Ideal Theorem (MIT), namely that every nontrivial commutative ring has a maximal ideal. |
 | [2404.18432](https://arxiv.org/abs/2404.18432) | Structure-preserving particle methods for the Landau collision operator using the metriplectic framework | Direct | Full text | We present a novel family of particle discretisation methods for the nonlinear Landau collision operator. |
@@ -191,12 +191,12 @@ Direct arXiv abstract endpoints were unavailable for: `2404.15438`, `2404.16327`
 ## Coverage accounting after this run
 
 - Fixed DeepMind repository catalog: **471** repositories.
-- Unique repository/manifest composite paths: **13,442**.
-- Unique deduplicated documents: **11,960**.
-- Full-text reviews: **1,883**.
+- Unique repository/manifest composite paths: **13,437**.
+- Unique deduplicated documents: **11,955**.
+- Full-text reviews: **1,881**.
 - Methods-only reviews: **2**.
-- Title/abstract screens: **10,075**.
-- `formal-papers-2024` manifest coverage: **1,420 / 4,075**; **2,655** remain.
+- Title/abstract screens: **10,072**.
+- `formal-papers-2024` manifest coverage: **1,415 / 4,075**; **2,660** remain.
 - Persistent duplicate published-DOI groups: `10.4230/lipics.itcs.2022.48`, `10.1007/s00454-023-00573-2`, and `10.4230/lipics.ccc.2022.4` (version/provenance aliases retained, not double-counted).
 
 The corpus review is not finished; the recurring task must remain enabled.
