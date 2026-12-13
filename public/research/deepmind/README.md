@@ -129,3 +129,11 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. Of the abstracts, 109 were verified directly on arXiv and 11 endpoint failures were recovered through exact-title alternate/full-text-index sources.
 - Post-commit coverage: **13,082 repository/manifest paths; 11,600 document IDs; 1,793 full text; 2 methods only; 9,805 screens**. For 2024, **1,060/4,075** manifests are registered and screened, leaving **3,015**.
 - No experimental antigravity or fifth-force evidence was found. Reusable results include corrected charged-particle integration, diffraction tomography, quantum uncertainty/memory models, Poisson event likelihoods, sparse signal recovery, stochastic PDE backgrounds, and observability/control methods.
+
+## 2024 formal-paper tranche 10
+
+- Report: [Manifest-Enumeration-2024-Tranche-10.md](Manifest-Enumeration-2024-Tranche-10.md)
+- Reconciled **123 manifests** in `2404.00370`–`2404.07026`; three were already covered, leaving **120 new documents**.
+- Added **30 full-text/formalization reviews** and **90 individual screens**. 112 abstracts were verified directly and eight endpoint failures recovered through exact-title sources.
+- Post-commit coverage: **13,202 repository/manifest paths; 11,720 document IDs; 1,823 full text; 2 methods only; 9,895 screens**. For 2024, **1,180/4,075** are covered, leaving **2,895**.
+- No experimental antigravity or fifth-force evidence was found; `2404.02350` is a theoretical vacuum-energy model, not an observation.
