@@ -106,3 +106,10 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Expected post-commit coverage: **12,722 manifest paths; 11,240 document IDs; 1,703 full text; 2 methods only; 9,535 screens**. For 2024, **700/4,075** manifests are registered and screened, leaving **3,375**.
 - No experimental antigravity or fifth-force evidence was found. Reusable results address model-discrepancy sensitivity, Brownian-oscillator calibration, multi-frequency inverse-source stability, synchronization artifacts, quantum error mitigation, decoherence/information gain and shallow-shadow characterization.
 
+## 2024 formal-paper tranche 7
+
+- Report: [Manifest-Enumeration-2024-Tranche-07.md](Manifest-Enumeration-2024-Tranche-07.md)
+- Direct tree enumeration reconciled **124 manifests** in `2402.18387`–`2403.05734`; four were already covered by the registry backlog, leaving **120 new documents**.
+- Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. All 30 promoted PDFs were text-extracted; ten abstract endpoint failures were recovered through exact-title alternate primary or bibliographic sources.
+- Post-commit coverage: **12,842 manifest paths; 11,360 document IDs; 1,733 full text; 2 methods only; 9,625 screens**. For 2024, **820/4,075** manifests are registered and screened, leaving **3,255**.
+- No experimental antigravity or fifth-force evidence was found. Reusable results address symmetry-aware quantum phase estimation, noise-mitigated self-calibrating classical shadows, sensing identifiability and conventional restricted-four-body orbit dynamics; all remain methods or controls rather than new-force evidence.
