@@ -98,3 +98,11 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Expected post-commit coverage: **12,602 unique manifest paths; 11,120 unique document IDs; 1,673 full text; 2 methods only; 9,445 screens**. For 2024, **580/4,075** manifests are registered and screened, leaving **3,495**.
 - The closest physical match is an analytic Casimir-energy paper. It is reusable for conventional vacuum-boundary calculations but supplies no experimental antigravity or fifth-force evidence. Other reusable results concern quantum-state transfer, oscillator uncertainty, low-energy product formulas, robust Bayes factors, nuisance misspecification, inverse PDEs, sequential inference and control.
 
+### 2024 formal-paper tranche 6
+
+- Report: [Manifest-Enumeration-2024-Tranche-06.md](Manifest-Enumeration-2024-Tranche-06.md)
+- Direct tree enumeration reconciled 122 manifests in `2402.10557`–`2402.18377`; two were already covered by the registry backlog, leaving **120 new documents**.
+- Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. All promoted PDFs were text-extracted; eight abstract endpoint failures were recovered through exact-title alternate sources.
+- Expected post-commit coverage: **12,722 manifest paths; 11,240 document IDs; 1,703 full text; 2 methods only; 9,535 screens**. For 2024, **700/4,075** manifests are registered and screened, leaving **3,375**.
+- No experimental antigravity or fifth-force evidence was found. Reusable results address model-discrepancy sensitivity, Brownian-oscillator calibration, multi-frequency inverse-source stability, synchronization artifacts, quantum error mitigation, decoherence/information gain and shallow-shadow characterization.
+
