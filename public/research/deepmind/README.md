@@ -121,3 +121,11 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. Of the abstracts, 104 were verified directly on arXiv and 16 endpoint failures were recovered through exact-title alternate/full-text-index sources.
 - Post-commit coverage: **12,962 repository/manifest paths; 11,480 document IDs; 1,763 full text; 2 methods only; 9,715 screens**. For 2024, **940/4,075** manifests are registered and screened, leaving **3,135**.
 - No experimental antigravity or fifth-force evidence was found. Reusable results cover repaired relativistic diffusion and balance laws, synthetic gravity inversion, classical orbit reconstruction, Vlasov–Poisson backgrounds, quantum subspace/scattering diagnostics, and acoustic/wave veto methods.
+
+## 2024 formal-paper tranche 9
+
+- Report: [Manifest-Enumeration-2024-Tranche-09.md](Manifest-Enumeration-2024-Tranche-09.md)
+- Nested manifest enumeration reconciled **125 manifests** in `2403.14512`–`2404.00365`; five were already covered, leaving **120 new documents**.
+- Added **30 full-text/formalization reviews** and **90 individual title/abstract/formalization screens**. Of the abstracts, 109 were verified directly on arXiv and 11 endpoint failures were recovered through exact-title alternate/full-text-index sources.
+- Post-commit coverage: **13,082 repository/manifest paths; 11,600 document IDs; 1,793 full text; 2 methods only; 9,805 screens**. For 2024, **1,060/4,075** manifests are registered and screened, leaving **3,015**.
+- No experimental antigravity or fifth-force evidence was found. Reusable results include corrected charged-particle integration, diffraction tomography, quantum uncertainty/memory models, Poisson event likelihoods, sparse signal recovery, stochastic PDE backgrounds, and observability/control methods.
