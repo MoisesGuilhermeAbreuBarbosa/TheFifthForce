@@ -54,3 +54,12 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Added 222 missing registry paths, completing **3,588/3,588 registered and 3,588/3,588 screened** for the union. The current 3,559-manifest tree is fully covered, and all 29 historical removals remain explicitly pinned.
 - Audited cumulative coverage is expected to be **12,122 unique registry paths; 10,540 unique document IDs; 1,523 full text; 2 methods only; 9,015 screens** pending the post-commit duplicate audit.
 - None of the tranche reports experimental antigravity or fifth-force evidence. Reusable results concern robust estimation/control, system identification, Koopman reduction, kinetic/flow/ion systematics, quantum-error thresholds and formal methods.
+
+### 2024 formal-paper tranche 1
+
+- Report: [Manifest-Enumeration-2024-Tranche-01.md](Manifest-Enumeration-2024-Tranche-01.md)
+- Verified the pinned 2024 tree contains 4,075 arXiv manifest directories.
+- Reviewed 120 documents (`2401.00022`–`2401.06956`): 30 full-text/formalization reviews and 90 individual title/abstract/formalization screens.
+- Recovered 17 unavailable arXiv abstract endpoints through exact-title alternate primary, publisher or literature sources; no tranche abstract remains blocked.
+- Cumulative expected coverage: **12,242 registry paths; 10,660 document IDs; 1,553 full text; 2 methods only; 9,105 screens**. For 2024, **220/4,075 paths are registered**, **120/4,075 documents are screened**, and 3,955 remain unscreened.
+- No experimental antigravity or fifth-force evidence was found. Strong reuse candidates include robust variational PINNs, variable projection, PDE estimators/control, mixed-precision inverse solvers, HJB reachable sets, quantum-noise suppression and band-gap nuisance models.
