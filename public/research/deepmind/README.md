@@ -143,7 +143,8 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Report: [Manifest-Enumeration-2024-Tranche-11.md](Manifest-Enumeration-2024-Tranche-11.md)
 - Enumerated **120 new manifests** in `2404.07028`–`2404.14440`, with no backlog duplicates.
 - Added **30 full-text reviews** and **90 screens**; 110 abstracts were direct and ten recovered by exact-title alternates.
-- Post-commit: **13,437 paths; 11,955 documents; 1,881 full text; 2 methods; 10,072 screens**. 2024 coverage is **1,415 / 4,075**, leaving **2,660**.
+- Post-commit: **13,557 paths; 12,075 documents; 1,911 full text; 2 methods; 10,162 screens**. 2024 coverage is **1,535 / 4,075**, leaving **2,540**.
 - No experimental fifth-force evidence; `2404.13187` is a hypothetical Lorentz-violating Casimir calculation, not an observation.
 - [2024 manifest enumeration tranche 12](Manifest-Enumeration-2024-Tranche-12.md): 120 individually verified manifests (115 new unique documents: 28 full-text/formalization reviews and 87 title/abstract screens; 5 deduplication refreshes), arXiv 2404.15074–2405.04552.
+- [2024 manifest enumeration tranche 13](Manifest-Enumeration-2024-Tranche-13.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2405.04617–2405.14749.
 
