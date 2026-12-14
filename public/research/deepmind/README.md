@@ -44,7 +44,7 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Verified 120 manifests/documents (`2312.05504`–`2312.13047`): 30 full-text/formalization reviews and 90 title/abstract/formalization screens.
 - Direct arXiv abstract pages supplied 102 records; 18 inaccessible endpoints were recovered through exact-title alternate primary, publisher or literature-index sources. No new unresolved abstract block was added.
 - The promoted set covers robust and dual control, DAE contraction, inverse mean-field games, aggregation kinetics, compressible-flow boundaries, affine gravity, Fokker–Planck density estimation, quantum algorithms/simulation/error correction, fractional dynamics, mechanical localization, stress correlations, nonlocal heat, inverse peridynamics and de Sitter pseudospectra. None is experimental evidence for antigravity or a fifth force.
-- Post-commit audited coverage: **11,900 unique manifest paths; 10,432 unique document IDs; 1,497 full text; 2 methods only; 8,933 screens**. This tranche added 118 new paths plus 2 already-registered documents. For 2023, the registry has **3,366 unique paths** and the ledger had **3,480 screened IDs**; the provisional 3,572 denominator was superseded by the tranche-30 repository-version reconciliation. Registry/ledger reconciliation leaves 3 registry-only and 117 ledger-only IDs, and three older duplicate-DOI groups remain to adjudicate.
+- Post-commit audited coverage: **11,900 unique manifest paths; 10,522 unique document IDs; 1,497 full text; 2 methods only; 8,933 screens**. This tranche added 118 new paths plus 2 already-registered documents. For 2023, the registry has **3,366 unique paths** and the ledger had **3,480 screened IDs**; the provisional 3,572 denominator was superseded by the tranche-30 repository-version reconciliation. Registry/ledger reconciliation leaves 3 registry-only and 117 ledger-only IDs, and three older duplicate-DOI groups remain to adjudicate.
 
 ### 2023 formal-paper tranche 30 and completion
 
@@ -143,11 +143,12 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Report: [Manifest-Enumeration-2024-Tranche-11.md](Manifest-Enumeration-2024-Tranche-11.md)
 - Enumerated **120 new manifests** in `2404.07028`–`2404.14440`, with no backlog duplicates.
 - Added **30 full-text reviews** and **90 screens**; 110 abstracts were direct and ten recovered by exact-title alternates.
-- Post-commit: **13,917 paths; 12,435 documents; 2,001 full text; 2 methods; 10,432 screens**. 2024 coverage is **1,895 / 4,075**, leaving **2,180**.
+- Post-commit: **14,037 paths; 12,555 documents; 2,031 full text; 2 methods; 10,522 screens**. 2024 coverage is **2,015 / 4,075**, leaving **2,060**.
 - No experimental fifth-force evidence; `2404.13187` is a hypothetical Lorentz-violating Casimir calculation, not an observation.
 - [2024 manifest enumeration tranche 12](Manifest-Enumeration-2024-Tranche-12.md): 120 individually verified manifests (115 new unique documents: 28 full-text/formalization reviews and 87 title/abstract screens; 5 deduplication refreshes), arXiv 2404.15074–2405.04552.
 - [2024 manifest enumeration tranche 13](Manifest-Enumeration-2024-Tranche-13.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2405.04617–2405.14749.
 - [2024 manifest enumeration tranche 14](Manifest-Enumeration-2024-Tranche-14.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2405.15020–2406.08994.
 - [2024 manifest enumeration tranche 15](Manifest-Enumeration-2024-Tranche-15.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2406.09090–2407.10073.
 - [2024 manifest enumeration tranche 16](Manifest-Enumeration-2024-Tranche-16.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2407.13015–2408.10785.
+- [2024 manifest enumeration tranche 17](Manifest-Enumeration-2024-Tranche-17.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2408.13043–2409.16173.
 
