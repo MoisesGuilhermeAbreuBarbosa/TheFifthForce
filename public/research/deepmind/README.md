@@ -143,7 +143,7 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Report: [Manifest-Enumeration-2024-Tranche-11.md](Manifest-Enumeration-2024-Tranche-11.md)
 - Enumerated **120 new manifests** in `2404.07028`–`2404.14440`, with no backlog duplicates.
 - Added **30 full-text reviews** and **90 screens**; 110 abstracts were direct and ten recovered by exact-title alternates.
-- Post-commit: **14,277 paths; 12,795 documents; 2,091 full text; 2 methods; 10,702 screens**. 2024 coverage is **2,255 / 4,075**, leaving **1,820**.
+- Post-commit: **14,397 paths; 12,915 documents; 2,121 full text; 2 methods; 10,792 screens**. 2024 coverage is **2,375 / 4,075**, leaving **1,700**.
 - No experimental fifth-force evidence; `2404.13187` is a hypothetical Lorentz-violating Casimir calculation, not an observation.
 - [2024 manifest enumeration tranche 12](Manifest-Enumeration-2024-Tranche-12.md): 120 individually verified manifests (115 new unique documents: 28 full-text/formalization reviews and 87 title/abstract screens; 5 deduplication refreshes), arXiv 2404.15074–2405.04552.
 - [2024 manifest enumeration tranche 13](Manifest-Enumeration-2024-Tranche-13.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2405.04617–2405.14749.
@@ -153,3 +153,4 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - [2024 manifest enumeration tranche 17](Manifest-Enumeration-2024-Tranche-17.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2408.13043–2409.16173.
 - [2024 manifest enumeration tranche 18](Manifest-Enumeration-2024-Tranche-18.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2410.01000–2410.20209; 109 direct abstracts and 11 exact-title/full-text-index recoveries.
 - [2024 manifest enumeration tranche 19](Manifest-Enumeration-2024-Tranche-19.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2410.21020–2411.09819; 113 direct abstracts and 7 exact-title/full-text-index recoveries.
+- [2024 manifest enumeration tranche 20](Manifest-Enumeration-2024-Tranche-20.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2411.10043–2412.18033; 106 direct abstracts and 14 exact-title/full-text-index recoveries.
