@@ -143,7 +143,7 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - Report: [Manifest-Enumeration-2024-Tranche-11.md](Manifest-Enumeration-2024-Tranche-11.md)
 - Enumerated **120 new manifests** in `2404.07028`–`2404.14440`, with no backlog duplicates.
 - Added **30 full-text reviews** and **90 screens**; 110 abstracts were direct and ten recovered by exact-title alternates.
-- Post-commit: **14,877 paths; 13,394 documents; 2,241 full text; 2 methods; 11,151 screens**. 2024 coverage is **2,855 / 4,075**, leaving **1,220**.
+- Post-commit: **14,997 paths; 13,513 documents; 2,271 full text; 2 methods; 11,240 screens**. 2024 coverage is **2,975 / 4,075**, leaving **1,100**.
 - No experimental fifth-force evidence; `2404.13187` is a hypothetical Lorentz-violating Casimir calculation, not an observation.
 - [2024 manifest enumeration tranche 12](Manifest-Enumeration-2024-Tranche-12.md): 120 individually verified manifests (115 new unique documents: 28 full-text/formalization reviews and 87 title/abstract screens; 5 deduplication refreshes), arXiv 2404.15074–2405.04552.
 - [2024 manifest enumeration tranche 13](Manifest-Enumeration-2024-Tranche-13.md): 120 new unique documents (30 full-text/formalization reviews; 90 title/abstract screens), arXiv 2405.04617–2405.14749.
@@ -158,3 +158,4 @@ The [manifest discovery register](Period-Manifest-Discovery.tsv) contains 11,782
 - [2024 manifest enumeration tranche 22](Manifest-Enumeration-2024-Tranche-22.md): 120 previously unprocessed unique documents (30 full-text/formalization reviews; 90 title/abstract screens), deterministic gaps arXiv 2405.16881–2406.06191; 115 direct abstracts and 5 exact-ID/full-text-index recoveries.
 - [2024 manifest enumeration tranche 23](Manifest-Enumeration-2024-Tranche-23.md): 120 previously unprocessed unique documents (30 full-text/formalization reviews; 90 title/abstract screens), deterministic gaps arXiv 2406.06195–2406.16918; 107 direct abstracts and 13 exact-ID/full-text-index recoveries.
 - [2024 manifest enumeration tranche 24](Manifest-Enumeration-2024-Tranche-24.md): 120 previously unprocessed manifests comprising 119 new unique documents (30 full-text/formalization reviews; 89 title/abstract screens) and 1 version-level deduplication refresh, arXiv 2406.18066–2407.10218; 107 direct abstracts and 13 exact-ID/full-text-index recoveries.
+- [2024 manifest enumeration tranche 25](Manifest-Enumeration-2024-Tranche-25.md): 120 previously unprocessed manifests comprising 119 new unique documents (30 full-text/formalization reviews; 89 title/abstract screens) and 1 content/version deduplication refresh, arXiv 2407.10232–2408.01849; 105 direct abstracts and 15 exact-ID/full-text-index recoveries.
